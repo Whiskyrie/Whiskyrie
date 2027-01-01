@@ -33,12 +33,9 @@ Olá! Sou o Evandro, desenvolvedor Back-End com conhecimentos em Front-End. Atua
   <img height="150em" src="https://streak-stats.demolab.com?user=Whiskyrie&theme=midnight-purple&hide_border=true&border_radius=20" alt="Sequência de contribuições" />
 </div>
 
-<!--
-  Card de métricas gerado por GitHub Actions (.github/workflows/metrics.yml).
-  Descomente esta linha depois que o workflow "Metrics" rodar com sucesso pela 1ª vez
-  (ele cria o branch `metrics` com o arquivo github-metrics.svg):
+<div align="center">
   <img src="https://raw.githubusercontent.com/Whiskyrie/Whiskyrie/metrics/github-metrics.svg" alt="Métricas do GitHub" />
--->
+</div>
 
 
 ## Educação
